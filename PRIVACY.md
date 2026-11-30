@@ -6,7 +6,7 @@
 
 **Privacy policy**
 
-- **Operator**　The Reality Team
+- **Developer and operator**　The Reality Team
 - **Privacy contact**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **Effective date**　2026-11-21
 
@@ -28,7 +28,7 @@ Uninstalling removes the local private copy. Exports remain in the shared Movies
 
 **隐私政策**
 
-- **运营主体**　The Reality Team
+- **开发者及运营方**　The Reality Team
 - **隐私联系邮箱**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **生效日期**　2026-11-21
 
@@ -50,7 +50,7 @@ Reality Video Editor 在头显上处理你选择的素材。应用没有互联�
 
 **隱私權政策**
 
-- **營運者**　The Reality Team
+- **開發者及營運者**　The Reality Team
 - **隱私聯絡信箱**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **生效日期**　2026-11-21
 
@@ -72,7 +72,7 @@ Reality Video Editor 會在頭戴裝置上處理你選取的素材。應用程�
 
 **プライバシーポリシー**
 
-- **運営者**　The Reality Team
+- **開発・運営**　The Reality Team
 - **プライバシーに関する連絡先**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **発効日**　2026-11-21
 
@@ -94,7 +94,7 @@ Reality Video Editor は、選択した素材を端末上で処理します。�
 
 **개인정보 처리방침**
 
-- **운영자**　The Reality Team
+- **개발 및 운영**　The Reality Team
 - **개인정보 문의**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **시행일**　2026-11-21
 
@@ -116,7 +116,7 @@ Reality Video Editor는 선택한 미디어를 기기 안에서 처리합니다.
 
 **Politique de confidentialité**
 
-- **Exploitant**　The Reality Team
+- **Développeur et exploitant**　The Reality Team
 - **Contact pour la confidentialité**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **Date d’effet**　2026-11-21
 
@@ -138,7 +138,7 @@ La désinstallation efface la copie privée locale. Les exports restent dans le 
 
 **Datenschutzerklärung**
 
-- **Betreiber**　The Reality Team
+- **Entwicklung und Betrieb**　The Reality Team
 - **Datenschutzkontakt**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **Gültig ab**　2026-11-21
 
@@ -160,7 +160,7 @@ Bei der Deinstallation wird die lokale private Kopie gelöscht. Exporte bleiben 
 
 **Política de privacidad**
 
-- **Responsable**　The Reality Team
+- **Desarrollador y responsable**　The Reality Team
 - **Contacto de privacidad**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **Fecha de entrada en vigor**　2026-11-21
 
@@ -182,7 +182,7 @@ Al desinstalar la aplicación se borra la copia privada local. Las exportaciones
 
 **Политика конфиденциальности**
 
-- **Оператор**　The Reality Team
+- **Разработчик и оператор**　The Reality Team
 - **Контакт по вопросам конфиденциальности**　[therealityteam2026@gmail.com](mailto:therealityteam2026@gmail.com)
 - **Дата вступления в силу**　2026-11-21
 
