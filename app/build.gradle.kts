@@ -6,7 +6,7 @@ plugins {
 }
 
 /** The release version, MAJOR.MINOR.PATCH (see versionCode below). */
-val APP_VERSION = listOf(1, 0, 1)
+val APP_VERSION = listOf(1, 0, 2)
 val productName = "Reality Video Editor"
 
 abstract class CopyPrivacyPolicy : DefaultTask() {
